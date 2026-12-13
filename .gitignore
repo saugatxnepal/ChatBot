@@ -1,0 +1,161 @@
+
+# ==============================
+# Environment Variables & Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+secrets/
+credentials.json
+service-account*.json
+
+# ==============================
+# Python Cache & Compiled Files
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+
+# ==============================
+# Virtual Environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ==============================
+# Package & Build Files
+# ==============================
+build/
+dist/
+site/
+.eggs/
+*.egg
+*.egg-info/
+wheels/
+pip-wheel-metadata/
+
+# ==============================
+# Testing & Coverage
+# ==============================
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+nosetests.xml
+pytestdebug.log
+
+# ==============================
+# Jupyter Notebook
+# ==============================
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# ==============================
+# IDE & Editors
+# ==============================
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# ==============================
+# Operating System
+# ==============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==============================
+# Logs & Temporary Files
+# ==============================
+*.log
+logs/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# ==============================
+# Django
+# ==============================
+*.sqlite3
+db.sqlite3
+media/
+staticfiles/
+
+# ==============================
+# Flask
+# ==============================
+instance/
+
+# ==============================
+# FastAPI / Uvicorn
+# ==============================
+uvicorn.log
+
+# ==============================
+# Machine Learning & AI
+# ==============================
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.hdf5
+*.onnx
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.model
+*.bin
+
+# Dataset files
+data/
+datasets/
+*.csv
+*.parquet
+*.feather
+
+# Model outputs
+models/
+checkpoints/
+outputs/
+runs/
+wandb/
+mlruns/
+
+# ==============================
+# PyTorch / TensorFlow
+# ==============================
+.tensorboard/
+lightning_logs/
+
+# ==============================
+# Dependency Managers
+# ==============================
+poetry.lock
+Pipfile.lock
+
+# ==============================
+# Other
+# ==============================
+.cache/
+.pytest_cache/
+.streamlit/secrets.toml
